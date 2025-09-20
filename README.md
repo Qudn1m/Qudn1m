@@ -1,4 +1,6 @@
 ## Hi there 👋
+### I'm a dreamer with low energy, lot's of idea but lacks executions
+"Jack of all trades, master of none, but oftentimes better than a master of one" decribe me the most
 
 <!--
 **Qudn1m/Qudn1m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
