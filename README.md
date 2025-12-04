@@ -1,5 +1,5 @@
 ## Hi there 👋
-### I'm a dreamer with low energy, lot's of idea but lacks executions
+### I'm a dreamer with low energy, lot's of idea but low motivation
 "Jack of all trades, master of none, but oftentimes better than a master of one" decribe me the most
 
 <!--
